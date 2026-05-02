@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Marketing Campaign Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Marketing Campaign Dashboard</h1>
+
+    <div class="container">
+
+        <!-- Form Section -->
+        <div class="form">
+            <h2>Create Campaign</h2>
+            <input type="text" id="name" placeholder="Campaign Name">
+            <input type="number" id="budget" placeholder="Budget">
+            <input type="date" id="date">
+            <button onclick="addCampaign()">Add Campaign</button>
+        </div>
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+            <h2>Campaign List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Budget</th>
+                        <th>Date</th>
+                        <th>Clicks</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="campaignTable"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
